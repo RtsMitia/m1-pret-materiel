@@ -33,7 +33,7 @@ Une ligne par étape, remplie pendant le travail.
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
 | 20:20 | 1 | liste.html complété, 3 équipements ajoutés , page ouverte dans le navigateur et validateur W3C vérifié | | |
-| | 2 | | | |
+| 20:46 | 2 | Formulaire complété, validation native testée (champ vide et e-mail incorrect), focus vérifié via label | | |
 | | 3 | | | |
 | | 4 | | | |
 | | 5 | | | |
@@ -47,7 +47,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
-> Réponse :
+> Réponse : Id identifie de manière unique un élément HTML. Name définit le nom d'un champ utilisé lors de l'envoi d'un formulaire. c'est name qui servira à récupérer les valeurs envoyées via post ou get
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
