@@ -2,11 +2,11 @@
 
 | | |
 |---|---|
-| **Numéro ETU** | |
-| **Nom et prénom** | |
+| **Numéro ETU** | ETU003363 |
+| **Nom et prénom** | RATSITO Oelirivo Mitia |
 | **Date** | |
 | **Durée réelle** | |
-| **Dépôt public** | |
+| **Dépôt public** | https://github.com/RtsMitia/m1-pret-materiel |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
 | **Dernier commit** | |
 
