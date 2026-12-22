@@ -3,13 +3,13 @@
 | | |
 |---|---|
 | **Numéro ETU** | ETU003636 |
-| **Nom et prénom** | |
+| **Nom et prénom** | RATSITO Oelirivo Mitia|
 | **Date** | |
 | **Durée réelle** | |
-| **Dépôt public** | |
+| **Dépôt public** | https://github.com/RtsMitia/m1-pret-materiel |
 | **Chemin de ce journal** | `journal/seance-02/journal-seance-02.md` |
 | **Dernier commit** | |
-| **Système et version de PHP** | |
+| **Système et version de PHP** | Windows, php 8.3.38 |
 
 ---
 
@@ -19,11 +19,11 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 | Compétence | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|
-| Écrire du SQL (CREATE, INSERT, SELECT) | ☐ | ☐ | ☐ | ☐ |
-| Connexion et requêtes avec PDO | ☐ | ☐ | ☐ | ☐ |
-| Requêtes préparées | ☐ | ☐ | ☐ | ☐ |
-| Traitement d'un formulaire POST | ☐ | ☐ | ☐ | ☐ |
-| Échappement et failles XSS | ☐ | ☐ | ☐ | ☐ |
+| Écrire du SQL (CREATE, INSERT, SELECT) | ☐ | ☐ | ☑ | ☐ |
+| Connexion et requêtes avec PDO | ☐ | ☐ | ☑ | ☐ |
+| Requêtes préparées | ☐ | ☐ | ☑ | ☐ |
+| Traitement d'un formulaire POST | ☐ | ☐ | ☑ | ☐ |
+| Échappement et failles XSS | ☐ | ☐ | ☑ | ☐ |
 
 ---
 
@@ -31,8 +31,8 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
-| | 1 | | | |
-| | 2 | | | |
+| | 1 | Trois fichiers complétés, php init.php exécuté, base SQLite créée et ignorée par Git, initialisation relancée pour vérifier son comportement idempotent | | |
+| | 2 | liste.php complété, tableau alimenté par SQLite, données échappées avec e(), pastilles d'état ajoutées et message « Aucun équipement » prévu pour une liste vide | | |
 | | 3 | | | |
 | | 4 | | | |
 | | 5 | | | |
@@ -43,11 +43,12 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 **Partie 1 : quelle différence de comportement entre `php init.php` lancé une première fois et une seconde fois ? Quel rôle joue `PDO::ERRMODE_EXCEPTION` ? Pourquoi le fichier `.sqlite` n'est-il pas versionné ?**
 
-> Réponse :
+> Réponse : Lors de la première exécution, le script crée la base de données SQLite, crée les tables et insère les quatre équipements.
+Lors de la deuxième exécution, le script s'exécute sans erreur et affiche toujours quatre équipements. PDO::ERRMODE_EXCEPTION configure PDO pour qu'il lance une exception lorsqu'une erreur SQL se produit. Le fichier .sqlite contient les données de la base de données, qui peuvent être générées localement.
 
 **Partie 2 : quelle différence entre `<?= ... ?>` et `<?php echo ... ?>` ? Pourquoi `(int)` devant `$eq['id']` ?**
 
-> Réponse :
+> Réponse : `<?= ... ?>` est simplement un raccourci de echo, (int) permet de convertir une valeur en entier, c'est un cast
 
 **Partie 3 : que se passe-t-il à l'actualisation (F5) après un enregistrement ? Le résultat serait-il le même sans redirection ?**
 
