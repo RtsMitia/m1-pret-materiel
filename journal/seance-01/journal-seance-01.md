@@ -34,8 +34,8 @@ Une ligne par étape, remplie pendant le travail.
 |---|---|---|---|---|
 | 20:20 | 1 | liste.html complété, 3 équipements ajoutés , page ouverte dans le navigateur et validateur W3C vérifié | | |
 | 20:46 | 2 | Formulaire complété, validation native testée (champ vide et e-mail incorrect), focus vérifié via label | | |
-| | 3 | | | |
-| | 4 | | | |
+| | 3 | Bootstrap 5.3 intégré, navigation responsive, mise en page, tableau stylisé, boutons, formulaire et pied de page réalisé | | |
+| | 4 | Responsive testé à 360 px, 768 px et 1280 px, captures enregistrées et débordement du tableau corrigé sur mobile | | |
 | | 5 | | | |
 | | 6 | | | |
 
@@ -51,35 +51,13 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
-> Réponse :
+> Réponse : la navigation se replie sous 768 px, et c'est la classe navbar-expand-md qui commande ce seuil
 
 ---
 
 ## 3. Journal IA
 
 Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » et passez à la section suivante.
-
-### Échange n° 1
-
-- **Partie / niveau** :
-- **Essai seul avant le prompt** (durée, résultat) :
-- **Prompt envoyé** :
-- **Réponse retenue** (résumé) :
-- **Réponse rejetée ou modifiée**, avec la raison :
-- **Vérification effectuée** (documentation, test dans le navigateur, validateur) :
-- **Apprentissage** (une phrase, avec vos mots) :
-
-### Échange n° 2
-
-- **Partie / niveau** :
-- **Essai seul avant le prompt** :
-- **Prompt envoyé** :
-- **Réponse retenue** :
-- **Réponse rejetée ou modifiée** :
-- **Vérification effectuée** :
-- **Apprentissage** :
-
-*(Dupliquez le bloc autant de fois que nécessaire.)*
 
 ---
 
@@ -113,27 +91,27 @@ Pour le défi C (Tailwind), complétez la comparaison :
 
 **1. Quatre balises sémantiques de structure et leur rôle**
 
-> 
+> Header: Définit un en-tête pour un document, Nav: Définit des liens de navigation, Main: Définit le contenu principal d'un document, Footer: Définit un pied de page pour un document
 
 **2. Pourquoi associer `label` et champ avec `for` et `id` ?**
 
-> 
+> indiquer explicitement à quel champ correspond le label
 
 **3. Effet de `col-md-6` à 500 px, puis à 900 px**
 
-> 
+> À 500 px, la classe col-md-6 n'a aucun effet. À 900 px, l'élément possédant cette classe occupera 6 colonnes sur les 12 de la ligne parente.
 
 **4. Différence entre `container` et `container-fluid`**
 
-> 
+> container limite la largeur du contenu pour faciliter la lecture, tandis que container-fluid utilise toute la largeur disponible
 
 **5. Priorité entre `style.css` et Bootstrap pour une même propriété**
 
-> 
+>  Priorité style.css
 
 **6. Intérêt et coût d'un framework CSS**
 
-> 
+> un framework CSS permet de faciliter et d'accélérer le développement de l'interface d'un site web
 
 ---
 
@@ -149,11 +127,11 @@ Pour le défi C (Tailwind), complétez la comparaison :
 
 | Compétence | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|
-| Structure d'une page HTML | ☐ | ☐ | ☐ | ☐ |
-| Formulaire HTML | ☐ | ☐ | ☐ | ☐ |
-| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☐ | ☐ |
-| Grille Bootstrap | ☐ | ☐ | ☐ | ☐ |
-| Tests responsive | ☐ | ☐ | ☐ | ☐ |
+| Structure d'une page HTML | ☐ | ☐ | ☐ | ☑ |
+| Formulaire HTML | ☐ | ☐ | ☐ | ☑ |
+| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☑ | ☐ |
+| Grille Bootstrap | ☐ | ☐ | ☑ | ☐ |
+| Tests responsive | ☐ | ☐ | ☑ | ☐ |
 
 ---
 
